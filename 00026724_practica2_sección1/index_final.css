@@ -1,0 +1,13 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr; /* izquierda y derecha más anchas */
+  grid-template-rows: repeat(3, 1fr); /* tres filas iguales */
+  gap: 10px;
+  height: 500px; /* alto de la cuadrícula (puedes ajustar) */
+}
+
+.item {
+  border: 1px solid #ef9309;
+  padding: 20px;
+  text-align: center;
+}
