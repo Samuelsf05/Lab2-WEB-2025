@@ -14,9 +14,7 @@
 }
 
 .img-scale {
-  background:  orange;
-  width: 450px;
-  height: 450px;
+  width: auto;
+  height: 270px;
   object-fit: contain;
-  border-radius: 20px;
 }
