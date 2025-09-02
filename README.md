@@ -1,0 +1,3 @@
+# Labo 2:
+## ¿Hay cambios en la visualización del sitio web? Porqué se dan estos cambios entre tan pocas líneas de diseño CSS.
+- Si hay cambios, porque mientras en el ejercicio anterior con Flexbox los elementos se distribuían de forma lineal (en una sola fila o columna), al aplicar Grid ahora se organizan en una cuadrícula con filas y columnas definidas. Esto modifica la disposición del contenido en pantalla con muy pocas líneas de CSS, dando mayor control sobre la estructura que con Flexbox

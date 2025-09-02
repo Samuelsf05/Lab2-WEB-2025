@@ -11,3 +11,10 @@
   padding: 20px;
   text-align: center;
 }
+
+.img-scale {
+  border: 1px solid #ef9309;
+  width: 400px;
+  height: 400px;
+  object-fit: contain;
+}
