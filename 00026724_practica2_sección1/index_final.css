@@ -7,14 +7,16 @@
 }
 
 .item {
-  border: 1px solid #ef9309;
+  background: orange;
   padding: 20px;
   text-align: center;
+  border-radius: 20px;
 }
 
 .img-scale {
-  border: 1px solid #ef9309;
-  width: 400px;
-  height: 400px;
+  background:  orange;
+  width: 450px;
+  height: 450px;
   object-fit: contain;
+  border-radius: 20px;
 }
